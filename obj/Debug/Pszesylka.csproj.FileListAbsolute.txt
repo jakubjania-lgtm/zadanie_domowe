@@ -1,0 +1,30 @@
+C:\Users\student\Documents\3TP\Pszesylka\bin\Debug\Pszesylka.exe.config
+C:\Users\student\Documents\3TP\Pszesylka\bin\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Pszesylka\bin\Debug\Pszesylka.pdb
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.csproj.AssemblyReference.cache
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.Form1.resources
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.Properties.Resources.resources
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.csproj.GenerateResource.cache
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Pszesylka\obj\Debug\Pszesylka.pdb
+C:\Users\student\Documents\3TP\Pszesylka JJ\bin\Debug\Pszesylka.exe.config
+C:\Users\student\Documents\3TP\Pszesylka JJ\bin\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Pszesylka JJ\bin\Debug\Pszesylka.pdb
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.csproj.AssemblyReference.cache
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.Form1.resources
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.Properties.Resources.resources
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.csproj.GenerateResource.cache
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Pszesylka JJ\obj\Debug\Pszesylka.pdb
+C:\Users\student\Documents\3TP\Przesylka\bin\Debug\Pszesylka.exe.config
+C:\Users\student\Documents\3TP\Przesylka\bin\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Przesylka\bin\Debug\Pszesylka.pdb
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.csproj.AssemblyReference.cache
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.Form1.resources
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.Properties.Resources.resources
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.csproj.GenerateResource.cache
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.exe
+C:\Users\student\Documents\3TP\Przesylka\obj\Debug\Pszesylka.pdb
